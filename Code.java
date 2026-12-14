@@ -37,3 +37,14 @@ class WithdrawableAccount{
 
 
 }
+
+class SavingAccount{
+
+}
+class FDAccount{
+
+}
+class Current{
+
+}
+
